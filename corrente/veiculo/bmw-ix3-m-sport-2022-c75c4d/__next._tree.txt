@@ -1,0 +1,5 @@
+:HL["/lastrocloud-demos/corrente/_next/static/chunks/3bn1pz5awdj-o.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"bmw-ix3-m-sport-2022-c75c4d","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"veiculo","h":262208,"c":"$Q2"}]]
+0:{"b":"lHAOYAB2foS_4sSQVtp4x","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

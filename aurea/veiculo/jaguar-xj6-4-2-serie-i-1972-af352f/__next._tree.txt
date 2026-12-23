@@ -1,0 +1,5 @@
+:HL["/lastrocloud-demos/aurea/_next/static/chunks/3bn1pz5awdj-o.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"jaguar-xj6-4-2-serie-i-1972-af352f","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"veiculo","h":262208,"c":"$Q2"}]]
+0:{"b":"RkdoG5PXSejynaLHtqMVl","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

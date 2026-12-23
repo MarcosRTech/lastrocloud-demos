@@ -1,0 +1,3 @@
+:HL["/lastrocloud-demos/vertice/_next/static/chunks/3bn1pz5awdj-o.css","style"]
+1:[["children",{"s":"__PAGE__","h":128}]]
+0:{"b":"gEncGzpstgLnQOt2BK3hC","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
