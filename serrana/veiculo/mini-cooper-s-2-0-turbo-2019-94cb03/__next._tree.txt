@@ -2,4 +2,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"mini-cooper-s-2-0-turbo-2019-94cb03","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"veiculo","h":262208,"c":"$Q2"}]]
-0:{"b":"NpCrZK8xw0v7uTwWJFvw0","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"u0JTRfFs610J8T5LeDhiR","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

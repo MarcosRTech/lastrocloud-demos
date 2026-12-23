@@ -2,4 +2,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"toyota-corolla-2-0-2021-b39380","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"veiculo","h":262208,"c":"$Q2"}]]
-0:{"b":"rfRoSN43Y5ZCbVKbvrkIm","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"yPqGqrG-O3osXy712fwsd","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

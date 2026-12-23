@@ -1,4 +1,4 @@
 :HL["/lastrocloud-demos/serrana/_next/static/chunks/3bn1pz5awdj-o.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"NpCrZK8xw0v7uTwWJFvw0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"u0JTRfFs610J8T5LeDhiR","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
